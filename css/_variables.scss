@@ -1,0 +1,56 @@
+/**VARIABLES**/
+
+$color_subtitulos: rgb(176, 1, 33);
+$color_sombra: rgba(54,23,14,0.94);
+$color_verde_claro: #1BE5D3;
+$color_verde_oscuro: #005856;
+$color_rosa_claro: #db83be;
+$color_rosa_fuerte: #ac1980;
+$background_carrito: rgba(255,255,255,.93);
+$color_precio_carrito: #E75C78;
+$color_cafe_carrito: #934649;
+$color_precios: #260C0E;
+$color_precios_productos: #A5464C;
+$color_menu_nav: #261C1A;
+$color_contorno_carrito: #F5C4C1;
+
+$font_carrito_titulos: "Cormorant Garamond", serif;
+$font-carrito_productos: "Manrope", sans-serif;
+
+/** MIXINS **/
+
+@mixin imagen_barra($path, $altura) {
+    background-image: url("#{$path}");
+    height: $altura;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    width: 100%;
+}
+
+@mixin oscurece_barra($path) {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), url("#{$path}");
+}
+
+/** EXTEND **/
+
+%estilo_boton {
+    
+    font-family: 'PT Sans', sans-serif;
+    color: $color_sombra;
+    text-align: center;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    margin:1rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    display:block;
+    width: 70%;
+    cursor: pointer;
+    background-image: url(../img/barra2.jpg); 
+    box-shadow: 5px 7px 7px 5px $color_sombra;
+}

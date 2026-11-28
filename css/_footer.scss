@@ -1,0 +1,13 @@
+/** FOOTER **/
+
+footer {
+    margin-top:2rem;
+    @include imagen_barra("../img/img_footer.png",15rem );
+    color: $color_sombra;
+    text-align: center;
+
+    p {
+        padding-top: 2rem;
+        font-weight: 700;
+    }
+}

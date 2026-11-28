@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glossweb | Belleza que inspira</title>
+    <meta name="description" content="Descubre maquillaje, cuidado y accesorios seleccionados en Glossweb.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+    <link rel = "stylesheet" href = "css/main.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+    <header class = "header" id = "inicio">
+        <div class = "header__contenedor">
+            <div class = "header__contenedor--encabezado">
+                <div class = "header__contenedor--cartylogo">
+                    <div class = "header__contenedor--carrito">
+                        <button type="button" class="header__contenedor--img" aria-label="Abrir carrito de compras. 0 productos" aria-controls="aside__contenedor--carrito" aria-expanded="false">
+                            <img src="img/carrito.png" alt="" class="header__contenedor--imgcarrito" aria-hidden="true">
+                            <span id="header__contenedor--cartBadge" class="header__contenedor--badge" aria-hidden="true">0</span>
+                        </button>
+                        
+                    </div>
+                    <a href = "index.html">
+                        <img src="img/logo.png" class="header__contenedor--logo" alt="Glossweb, inicio">
+                    </a>
+                </div>
+                <nav class="header__contenedor--navegacion global__menus" aria-label="Navegación principal">
+                        <a href ="#inicio" class = "global__texto--metalico">Home</a>
+                        <a href="#catalogo" class="global__texto--metalico">Productos</a>
+                        <a href="nosotros.html" class="global__texto--metalico">Nosotros</a>
+                        <a href="contacto.html" class="global__texto--metalico">Contacto</a>
+                </nav>
+            </div>
+            <aside id="aside__contenedor--carrito" aria-label="Carrito de compras">
+                <div class = "aside__carrito--header">
+                    <img src = "img/icono_carrito.png" class = "header__contenedor--icarrito" alt = "Mi carrito">
+                    <h2>Mi Carrito</h2>
+                    <button type="button" id="aside__carrito--close" aria-label="Cerrar carrito de compras">&times;</button>
+                </div>
+
+                <div class="aside__carrito--body" aria-label="Productos en el carrito">
+
+                </div>
+                <div class = "aside__carrito--footer">
+                    <div class = "aside__carrito--totalyprecio">
+                        <img src="img/icono_venta_carrito.png" alt="" aria-hidden="true">
+                        <p class = "aside__carrito--total">Total</p>
+                        <p class="aside__carrito--tprecio" aria-label="Total de la compra">$ 0.00</p>
+                    </div>
+
+                    <button class = "aside__carrito--checkout global__boton">
+                        &#128717; Finalizar Compra
+                    </button>
+                </div>
+            </aside>
+                    
+            <section class="header__contenedor--hero" aria-labelledby="titulo-principal">
+                <div class = "header__contenedor--card">
+                    <p class="header__contenedor--version">DESCUBRE TU MEJOR VERSIÓN</p>
+                    <img src="img/separador.png" alt="" aria-hidden="true">
+                    <h1 id="titulo-principal" class="header__contenedor--inspira">Belleza que <span>inspira</span></h1>
+                    <p class = "header__contenedor--accesorio">Maquillaje, cuidado y accesorios seleccionados para ti.</p>
+                    <a class = "global__boton" href = "#bases">&#128717; COMPRAR AHORA</a>
+                </div>
+            </section>
+            <nav aria-label="Categorías de productos">
+                <div class="header__contenedor--misproductos global__menus">
+                    <a class = "global__texto--metalico" href = "#bases">Bases</a>
+                    <a class = "global__texto--metalico" href = "#labiales">Labiales</a>
+                    <a class = "global__texto--metalico" href = "#sombras">Sombras</a>
+                    <a class = "global__texto--metalico" href = "#lapices">Lápices</a>
+                    <a class = "global__texto--metalico" href = "#rimel">Rimel</a>
+                    <a class = "global__texto--metalico" href = "#otros">Otros</a>
+                </div>
+            </nav>
+        </div>
+
+    </header>
+
+
+    <!--Contenido principal de la página -->
+    <main id="contenido-principal" class="main__productos">
+            <p>Descubre nuestra selección de maquillaje, cuidado y accesorios.</p>
+            <div id="anuncio-carrito" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+            <section id="catalogo" aria-label="Catálogo de productos">
+            <article>
+                <h2 id = "bases">Bases de Maquillaje</h2>
+                <div class = "main__productos--grid">
+                    <div class = "main__produtos--card">
+                        <img src = "img/base1.png" alt = "Base matificante" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Base matificante</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 300.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-1" data-id="1" aria-label="Agregar Base matificante al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/base2.png" alt = "Base alta cobertura" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Base alta cobertura</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 350.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-2" data-id="2" aria-label="Agregar Base alta cobertura al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/base3.png" alt = "Base ligera" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Base ligera</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 250.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-3" data-id="3" aria-label="Agregar Base ligera al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/base4.png" alt = "BB Cream" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">BB Cream</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 450.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-4" data-id="4" aria-label="Agregar BB Cream al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                
+            </article>
+
+            <hr style="border: none; height: 4px;" class = "global__separador">
+            
+            <article>
+                <h2 id = "labiales">Labiales</h2>
+                <div class = "main__productos--grid">
+                    <div class = "main__produtos--card">
+                        <img src = "img/labiales.png" alt = "Labiales hidratantes" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Labiales hidratantes</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 399.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-5" data-id="5" aria-label="Agregar Labiales hidratantes al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/labiales1.png" alt = "Labiales mate" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Labiales mate</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 249.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-6" data-id="6" aria-label="Agregar Labiales mate al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/labiales2.png" alt = "Labiales nude" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Labiales nude</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 299.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-7" data-id="7" aria-label="Agregar Labiales nude al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/labiales3.png" alt = "Labiales red" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Labiales red</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 299.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-8" data-id="8" aria-label="Agregar Labiales red al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/labiales4.png" alt = "Gloss" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Gloss</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 250.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-9" data-id="9" aria-label="Agregar Gloss al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/labiales5.png" alt = "Labiales antiedad" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Labiales antiedad</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 599.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-10" data-id="10" aria-label="Agregar Labiales antiedad al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/labiales6.png" alt = "Labiales mate" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Tinta de labios</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 299.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-11" data-id="11" aria-label="Agregar Tinta de labios al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                
+            </article>
+
+            <hr style="border: none; height: 4px;" class = "global__separador">
+
+            <article>
+                <h2 id = "sombras">Sombras</h2>
+                <div class = "main__productos--grid">
+                    <div class = "main__produtos--card">
+                        <img src = "img/sombras1.png" alt = "Sombras Coloridas" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Sombras coloridas</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 2999.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-12" data-id="12" aria-label="Agregar Sombras coloridas al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/sombras2.png" alt = "Sombras básicas" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Sombras básicas</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 499.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-13" data-id="13" aria-label="Agregar Sombras básicas al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/sombras3.png" alt = "Sombras Terra" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Sombras terra</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 599.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-14" data-id="14" aria-label="Agregar Sombras terra al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/sombras4.png" alt = "Sombras brillantes" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Sombras brillantes</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 1,499.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-15" data-id="15" aria-label="Agregar Sombras brillantes al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/sombras5.png" alt = "Sombras vibrantes" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Sombras vibrantes</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 1999.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-16" data-id="16" aria-label="Agregar Sombras vibrantes al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/lapices6.png" alt = "Sombras en lápiz" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Sombras en lápiz</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 399.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-17" data-id="17" aria-label="Agregar Sombras en lápiz al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                </div>             
+            </article>
+
+            <hr style="border: none; height: 4px;" class = "global__separador">
+
+            <article>
+                <h2 id = "lapices">Lápices</h2>
+                <div class = "main__productos--grid">
+                    <div class = "main__produtos--card">
+                        <img src = "img/lapices1.png" alt = "Lápices básicos" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Lápices básicos</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 99.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-18" data-id="18" aria-label="Agregar Lápices básicos al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/lapices2.png" alt = "Lápices para ojos" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Lápices para ojos</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 299.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-19" data-id="19" aria-label="Agregar Lápices para ojos al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/lapices3.png" alt = "Lápices glitter" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Lápices glitter</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 399.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-20" data-id="20" aria-label="Agregar Lápices glitter al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/lapices4.png" alt = "Lápices retráctiles" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Lápices retráctiles</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 499.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-21" data-id="21" aria-label="Agregar Lápices retráctiles al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/lapices5.png" alt = "Lápices para labios" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Lápices para labios</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 399.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-22" data-id="22" aria-label="Agregar Lápices para labios al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    
+                </div>             
+            </article>
+
+            <hr style="border: none; height: 4px;" class = "global__separador">
+
+            <article>
+                <h2 id = "rimel">Rimel</h2>
+                <div class = "main__productos--grid">
+                    <div class = "main__produtos--card">
+                        <img src = "img/rimel1.png" alt = "Rimel para toda ocasión" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Rimel para toda ocasión</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 799.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-23" data-id="23" aria-label="Agregar Rimel para toda ocasión al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/rimel2.png" alt = "Rimel adaptativo" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Rimel adaptativo</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 1,199.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-24" data-id="24" aria-label="Agregar Rimel adaptativo al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/rimel3.png" alt = "Enchinador de pestañas" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Enchinador de pestañas</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 599.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-25" data-id="25" aria-label="Agregar Enchinador de pestañas al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/rimel4.png" alt = "Separador de pestaña" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Separador de pestañas</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 499.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-26" data-id="26" aria-label="Agregar Separador de pestañas al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    
+                </div>             
+            </article>
+
+            <hr style="border: none; height: 4px;" class = "global__separador">
+
+            <article>
+                <h2 id = "otros">Otros</h2>
+                <div class = "main__productos--grid">
+                    <div class = "main__produtos--card">
+                        <img src = "img/brochas.png" alt = "Brochas" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Brochas</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 2,599.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-27" data-id="27" aria-label="Agregar Brochas al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/blush.png" alt = "Blush" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Blush</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 299.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-28" data-id="28" aria-label="Agregar Blush al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/bronzer.png" alt = "Bronzer" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Bronzer</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 399.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-29" data-id="29" aria-label="Agregar Bronzer al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/labial_crema.png" alt = "Labiales en crema" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Labiales en crema</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 1,499.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-30" data-id="30" aria-label="Agregar Labiales en crema al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    <div class = "main__produtos--card">
+                        <img src = "img/paleta_blush.png" alt = "Blush en polvo" class = "main__productos--img">
+                        <div class = "main__productos--texto">
+                            <h3 class="main__productos--desc">Blush en polvo</h3>
+                            <img src="img/separador.png" alt="" aria-hidden="true">
+                            <p class = "main__productos--prec">&dollar; 1,199.00</p>
+                            <button type="button" class="global__boton main__productos--boton" id="comprar-31" data-id="31" aria-label="Agregar Blush en polvo al carrito">&#128722; Comprar</button>
+                        </div>
+                    </div>
+                    
+                </div>             
+            </article>
+        </section>  
+    </main>
+
+
+    <footer class="footer">
+        <p lang="en">Beauty that inspires.</p>
+        <p>Derechos reservados &copy; Glossweb</p>
+        <small>Los productos ofrecidos en esta página pueden o no estar disponibles en tienda.</small>
+    </footer> 
+    <script src = "js/app.js"></script>
+</body>
+</html>

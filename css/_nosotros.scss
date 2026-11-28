@@ -1,0 +1,164 @@
+/* =========================================
+   GLOSSWEB - PAGINA NOSOTROS
+   ========================================= */
+
+.nosotros {
+    width: min(95%, 120rem);
+    margin: 0 auto;
+    color: #260C0E;
+
+    h1, h2, h3 {
+        font-family: "Cormorant Garamond", serif;
+    }
+
+    h1 {
+        color: #6F3037;
+        font-size: clamp(2.8rem, 5vw, 5rem);
+    }
+
+    h2 {
+        color: #843B48;
+        font-size: clamp(2rem, 3.5vw, 3.2rem);
+        text-align: left;
+        background: none;
+        -webkit-text-fill-color: currentColor;
+    }
+
+    p {
+        font-family: "Manrope", sans-serif;
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+    &__hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2rem;
+        padding: 3rem 0;
+
+        &--contenido {
+            padding: 1rem;
+        }
+
+        &--imagen {
+            display: block;
+            width: 100%;
+            max-height: 25rem;
+            object-fit: cover;
+            border-radius: 1rem;
+        }
+    }
+
+    &__eyebrow {
+        color: #71343B;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+    }
+
+    &__intro {
+        max-width: 38rem;
+        font-size: 1.15rem !important;
+    }
+
+    &__historia,
+    &__filosofia {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 3rem;
+        padding: 3rem 1rem;
+
+        img {
+            display: block;
+            width: 100%;
+            max-height: 25rem;
+            object-fit: cover;
+            border-radius: 1rem;
+        }
+    }
+
+    &__proposito {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+        padding: 2rem 0;
+    }
+
+    &__tarjeta,
+    &__valor {
+        padding: 2rem;
+        border: 1px solid #D9A5A5;
+        border-radius: 1rem;
+        background: #FFF9FA;
+        box-shadow: 0 5px 16px rgba(54, 23, 14, 0.08);
+    }
+
+    &__valores {
+        padding: 3rem 0;
+
+        h2 {
+            text-align: center;
+        }
+
+        &--grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+        }
+    }
+
+    &__valor {
+        h3 {
+            color: #71343B;
+            font-size: 1.7rem;
+        }
+    }
+
+    &__frase {
+        color: #71343B;
+        font-family: "Cormorant Garamond", serif !important;
+        font-size: clamp(1.5rem, 2.5vw, 2.2rem) !important;
+        font-style: italic;
+    }
+
+    &__contacto {
+        margin: 2rem 0;
+        padding: 3rem 1.5rem;
+        border-radius: 1rem;
+        background: #FBE8ED;
+        text-align: center;
+
+        h2 {
+            text-align: center;
+        }
+
+        .global__boton {
+            width: fit-content;
+            margin: 1.5rem auto 0;
+        }
+    }
+}
+
+@media (max-width: 767px) {
+    .nosotros {
+        &__hero,
+        &__historia,
+        &__filosofia,
+        &__proposito {
+            grid-template-columns: 1fr;
+        }
+
+        &__valores--grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .nosotros {
+        &__valores--grid {
+            grid-template-columns: 1fr;
+        }
+    }
+}

@@ -1,0 +1,284 @@
+/** CSS DEL CARRITO **/
+
+#aside__contenedor--carrito {
+    //display: none;
+    position: absolute;
+    left: 0;
+}
+
+.header__contenedor--carrito {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    align-items: center;
+    padding-top: 1rem;
+    padding-left: 1rem;
+
+    .header__contenedor--imgcarrito {
+        width: 70px;
+        height: auto;
+        transition: transform .25s;
+        border-radius: 2.5rem;
+    }
+
+    &:hover, .header__contenedor--imgcarrito {
+        transform: scale(1.08);
+    }
+
+    .header__contenedor--badge {
+        position: absolute;
+        top: 10px;
+        right: -5px;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 18px;
+        font-weight: bold;
+        color: white;
+        background:  radial-gradient(circle at 30% 30%, #ffbfd2, #ff6f9d 70%);
+        border: 1.5px solid #FFD700;
+        box-shadow: 0 0 6px rgba(255,215,0,.8), 0 0 12px rgba(255,215,0,.4), inset 0 2px 2px rgba(255,255,255,.7);
+        transition: all .3s;
+
+        &::before {
+            content:"";
+            position:absolute;
+            width:60%;
+            height:30%;
+            top:3px;
+            border-radius:50%;
+            background:rgba(255,255,255,.55);
+            filter:blur(1px);
+        }
+
+    }
+
+}
+
+@keyframes badgePop{
+
+    0%{
+        transform: scale(1);
+    }
+
+    40%{
+        transform: scale(1.35);
+    }
+
+    70%{
+        transform: scale(.9);
+    }
+
+    100%{
+        transform: scale(1);
+    }
+
+}
+
+.header__contenedor--badge.animate {
+    animation: badgePop .35s ease;
+}
+
+
+//CSS del ASIDE
+
+
+#aside__contenedor--carrito {
+    background: $background_carrito;
+    box-shadow: 0 15px 40px rgba(0,0,0,.12), 0 0 20px rgba(212,175,55,.15), inset 0 1px 0 rgba(255,255,255,.8);
+    transition:.45s cubic-bezier(.23,1,.32,1);
+
+    border:3px solid transparent;
+    border-radius:15px;
+    background: linear-gradient($background_carrito, $background_carrito) padding-box, linear-gradient(90deg, #8b6a00, #d4af37, #fff4b8, #d4af37, #8b6a00) border-box;
+    background-size:100% 100%, 250% 100%;
+    animation:goldShine 6s linear infinite;
+
+    transform:translateX(-100%) scale(.96);
+    opacity:0;
+    transition: transform .45s cubic-bezier(.22,1,.36,1), opacity .35s;
+
+    &.open {
+        transform:translateX(0) scale(1);
+        opacity:1;
+    }
+
+    &.close {
+        transform:translateX(-100%) scale(.96);
+        opacity:0;
+    }
+
+    .aside__carrito--header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom:1px solid #f1f1f1;
+        padding-left: 1rem;
+        padding-right: 1rem;
+
+        .header__contenedor--icarrito {
+            height: 3rem;
+        }
+
+        h2 {
+            margin: 0;
+            font-size: clamp(2rem, 4.5vw, 3.5rem);
+        }
+
+         #aside__carrito--close {
+            width:42px;
+            height:42px;
+            border-radius:50%;
+            border:none;
+            cursor:pointer;
+            font-size:24px;
+            color:#b95d7e;
+            background:white;
+            box-shadow: 0 5px 15px rgba(0,0,0,.08), inset 0 2px 2px rgba(255,255,255,.8);
+            transition:.3s;
+            &:hover {
+                transform:rotate(90deg);
+                color:white;
+                background:linear-gradient(145deg, #ff8db6, #ff5b95);
+            }
+        }
+
+    }
+
+    .aside__carrito--body {
+        flex:1;
+        max-height: 20rem;
+        overflow:auto;
+        padding:20px;
+        
+        &::-webkit-scrollbar{
+            width:8px;
+        }
+
+        &::-webkit-scrollbar-thumb{
+            background:#ffd4e4;
+            border-radius:20px;
+        }
+
+        .aside__carrito--producto {
+            /**display: flex;
+            align-items: center;
+            gap: 15px;**/
+            display: grid;
+            grid-template-columns: 2fr 4fr 1fr;
+            gap: 15px;
+            place-items: center;
+            margin-bottom: 2rem;
+            border-radius:22px;
+            box-shadow: 0 8px 25px rgba(0,0,0,.05);
+            transition:.35s;
+
+            &:hover {
+                transform:translateY(-4px);
+                box-shadow: 0 15px 30px rgba(0,0,0,.08);
+            }
+
+            .aside__carrito--ipr img {
+                width: 7rem;
+                border-radius: 1rem;
+                padding: 0.5rem;
+            }
+
+            .aside__carrito--desyprecio {
+                .aside__carrito--descripcion {
+                    font-size: clamp(1.5rem, 1.5vw, 1.8rem);
+                    font-family: $font-carrito_productos;
+                }
+                .aside__carrito--precio {
+                    font-family: $font-carrito_productos;
+                    font-size: clamp(1.5rem, 3.5vw, 1.8rem);
+                    font-weight: 700;
+                    color: $color_precio_carrito;
+                }
+
+                .aside__carrito--noelementos {
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: center;
+                    gap: 1.5rem;
+                    padding-left: 1rem;
+                    padding-right: 1rem;
+                    margin-top: 0;
+                    margin-bottom: 0.5rem;
+                    border-radius: 5rem;
+                    border: 2px solid $color_contorno_carrito;
+                    
+                    a {
+                        font-size: clamp(1.5rem, 1.5vw, 1.8rem);
+                        font-family: $font-carrito_productos;
+                        font-weight: 700;
+                        color: $color_precios;
+                        cursor: none;
+
+                    }
+
+                    .aside__carrito--mas, .aside__carrito--menos {
+                        transition: transform 0.3s ease;
+                        cursor: pointer;
+
+                        &:hover {
+                            transform: scale(2);
+                            color: $color_precios_productos;
+                        }
+                    }
+                }
+            }
+
+            .aside__carrito--elimina img {
+                width: 4rem;
+                transition: transform 0.3s ease;
+
+                &:hover {
+                    transform: scale(1.3);
+                    cursor: pointer;
+                }
+            }
+
+        }
+    }
+
+    .aside__carrito--footer {
+        text-align: center;
+        .aside__carrito--totalyprecio {
+            display: flex;
+            justify-content: space-between;
+            padding-left: 1rem;
+            padding-right: 1rem;
+
+            img {
+                width: 4rem;
+            }
+
+            .aside__carrito--total {
+                font-size: clamp(1.5rem, 1.5vw, 1.8rem);
+                font-family: $font-carrito_productos;
+                color: $color_cafe_carrito;
+            }
+
+            .aside__carrito--tprecio {
+                font-size: clamp(1.8rem, 1.5vw, 2rem);
+                font-family: $font-carrito_productos;
+                font-weight: 700;
+                color: $color_precios;
+            }
+        }
+    }
+}
+
+
+@keyframes goldShine{
+    from{
+        background-position:0 0, 0% 50%;
+    }
+    to{
+        background-position:0 0, 250% 50%;
+    }
+}

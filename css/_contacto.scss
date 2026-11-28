@@ -1,0 +1,204 @@
+/* =========================================
+   GLOSSWEB - PÁGINA DE CONTACTO
+   Estilos complementarios y accesibles
+   ========================================= */
+
+.contacto {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: clamp(2rem, 5vw, 4.5rem) 0;
+    color: #260C0E;
+
+    &__hero {
+        margin-bottom: clamp(2rem, 5vw, 4rem);
+        padding: clamp(2rem, 5vw, 4rem) 1.5rem;
+        border-radius: 1.5rem;
+        background: #FBE8ED;
+        text-align: center;
+    }
+
+    &__eyebrow {
+        margin: 0 0 0.75rem;
+        color: #71323D;
+        font-size: 0.9rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+    }
+
+    h1,
+    h2 {
+        color: #71323D;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 700;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: clamp(2.5rem, 6vw, 4.5rem);
+    }
+
+    &__intro {
+        max-width: 650px;
+        margin: 1rem auto 0;
+        font-size: 1.05rem;
+        line-height: 1.7;
+    }
+
+    &__contenido {
+        display: grid;
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        gap: clamp(2rem, 5vw, 4rem);
+        align-items: start;
+    }
+
+    &__informacion,
+    &__formulario {
+        min-width: 0;
+    }
+
+    &__informacion {
+        padding: clamp(1.5rem, 3vw, 2.5rem);
+        border-radius: 1.25rem;
+        background: #FBE8ED;
+
+        h2 {
+            margin-top: 0;
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+        }
+
+        p {
+            line-height: 1.7;
+        }
+    }
+
+    &__frase {
+        color: #71323D;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.5rem;
+        font-style: italic;
+        font-weight: 600;
+    }
+
+    &__imagen {
+        display: block;
+        width: 100%;
+        max-height: 320px;
+        margin-top: 1.5rem;
+        border-radius: 1rem;
+        object-fit: cover;
+    }
+
+    &__formulario {
+        padding: clamp(1.5rem, 3vw, 2.5rem);
+        border: 1px solid #D8A0A8;
+        border-radius: 1.25rem;
+        background: #fff;
+        box-shadow: 0 8px 24px rgba(38, 12, 14, 0.08);
+
+        h2 {
+            margin-top: 0;
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+        }
+
+        > p {
+            line-height: 1.6;
+        }
+    }
+
+    &__campo {
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+        margin: 1.25rem 0;
+
+        label {
+            color: #260C0E;
+            font-weight: 700;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            min-height: 48px;
+            padding: 0.8rem 0.9rem;
+            border: 1px solid #79515A;
+            border-radius: 0.55rem;
+            background: #fff;
+            color: #260C0E;
+            font: inherit;
+
+            &:focus-visible {
+                outline: 3px solid #8B4A58;
+                outline-offset: 3px;
+            }
+        }
+
+        textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        small {
+            color: #514044;
+            line-height: 1.5;
+        }
+    }
+
+    &__privacidad {
+        display: grid;
+        grid-template-columns: 1.25rem 1fr;
+        gap: 0.75rem;
+        align-items: start;
+        margin: 1.5rem 0;
+
+        input {
+            width: 1.15rem;
+            height: 1.15rem;
+            margin-top: 0.2rem;
+            accent-color: #71323D;
+        }
+
+        label {
+            color: #260C0E;
+            line-height: 1.6;
+        }
+    }
+
+    &__enviar {
+        min-height: 48px;
+        padding: 0.8rem 1.5rem;
+        border: 0;
+        cursor: pointer;
+    }
+
+    &__estado {
+        min-height: 1.5rem;
+        margin-top: 1rem;
+        color: #245B37;
+        font-weight: 700;
+        line-height: 1.5;
+    }
+}
+
+@media (max-width: 760px) {
+    .contacto {
+        &__contenido {
+            grid-template-columns: 1fr;
+        }
+
+        &__hero {
+            border-radius: 1rem;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contacto,
+    .contacto * {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

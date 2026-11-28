@@ -1,0 +1,102 @@
+/** CSS GLOBALES **/
+
+body {
+    font-family: 'Monserrat', sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    margin: 0 auto;
+    color: $color_precios;
+}
+
+.header__contenedor, main {
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1 {
+    font-size: clamp(3rem, 5vw, 6rem);
+    margin: 0;
+}
+
+h2 {
+    font-size: clamp(2rem, 4.5vw, 3.5rem);
+    text-align: center;
+    font-weight: 700;
+    color:#D56B92;
+    font-family: $font_carrito_titulos;
+    background: linear-gradient(180deg,#F5DDDF 0%, #E6B2B4 35%, #a55052 60%, #842327 100%);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+    font-weight: 700;
+}
+
+
+.global__texto {
+    padding-top: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    text-align: left;
+}
+
+
+.global__boton {
+    @extend %estilo_boton;    
+    display: inline-block;
+
+    &:hover {
+         background-image: url(../img/fondo_brillante.png);
+    }
+}
+
+.global__texto--metalico {
+    margin:0;
+    font-size: clamp(1.5rem, 1.5vw, 3rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: $color_menu_nav;
+
+    
+    &:hover {
+        color:$color_precio_carrito;
+        -webkit-transform: scale(1.1);
+    }
+}
+
+.global__menus {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+/** CSS Globales para pantallas de mas de 768px **/
+@media (min-width: 768px) {
+    body {
+        font-size: 1.7rem;
+    }
+
+    .header__contenedor, main {
+        max-width: 120rem;
+        width: 95%;
+    }
+
+    .global__boton {
+        margin: 2rem;
+        padding: 1rem 1rem;
+        font-size: 1.8rem;
+    }
+
+    .global__menus {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}

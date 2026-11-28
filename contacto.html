@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ponte en contacto con Glossweb. Envíanos tus preguntas, comentarios o consultas sobre nuestros productos.">
+    <title>Contacto | Glossweb</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel = "stylesheet" href = "css/main.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <header class="header" id="inicio">
+        <div class="header__contenedor">
+            <div class="header__contenedor--encabezado">
+                <a href="index.html" aria-label="Glossweb, página de inicio">
+                    <img src="img/logo.png" class="header__contenedor--logo" alt="Glossweb">
+                </a>
+
+                <nav class="header__contenedor--navegacion global__menus" aria-label="Navegación principal">
+                    <a href="index.html#inicio" class="global__texto--metalico">Home</a>
+                    <a href="nosotros.html" class="global__texto--metalico">Nosotros</a>
+                    <a href="index.html#catalogo" class="global__texto--metalico">Catálogo</a>
+                    <a href="contacto.html" class="global__texto--metalico" aria-current="page">Contacto</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="contenido-principal" class="contacto">
+        <section class="contacto__hero" aria-labelledby="titulo-principal">
+            <p class="contacto__eyebrow">ESTAMOS PARA ESCUCHARTE</p>
+            <h1 id="titulo-principal">Hablemos de belleza</h1>
+            <p class="contacto__intro">¿Tienes alguna pregunta, comentario o sugerencia? En Glossweb nos encantará leerte.</p>
+        </section>
+
+        <div class="contacto__contenido">
+            <section class="contacto__informacion" aria-label="Información de contacto">
+                <h2>Nos encantará conocerte</h2>
+                <p>Completa el formulario y cuéntanos cómo podemos ayudarte.</p>
+                <p class="contacto__frase" lang="en">Your voice matters.</p>
+                <img src="img/hero.png" alt="Composición de productos de maquillaje en tonos rosados" class="contacto__imagen">
+            </section>
+
+            <section class="contacto__formulario" aria-labelledby="titulo-formulario">
+                <h2 id="titulo-formulario">Envíanos un mensaje</h2>
+                <p>Los campos marcados con <span aria-hidden="true">*</span> son obligatorios.</p>
+
+                <form id="formulario-contacto" action="#" method="post">
+                    <div class="contacto__campo">
+                        <label for="nombre">Nombre completo <span aria-hidden="true">*</span></label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            autocomplete="name"
+                            required
+                            maxlength="100"
+                            aria-describedby="ayuda-nombre">
+                        <small id="ayuda-nombre">Escribe tu nombre y apellido.</small>
+                    </div>
+
+                    <div class="contacto__campo">
+                        <label for="correo">Correo electrónico <span aria-hidden="true">*</span></label>
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            autocomplete="email"
+                            inputmode="email"
+                            required
+                            maxlength="150">
+                    </div>
+
+                    <div class="contacto__campo">
+                        <label for="asunto">Motivo de contacto <span aria-hidden="true">*</span></label>
+                        <select id="asunto" name="asunto" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="productos">Información de productos</option>
+                            <option value="pedidos">Pedidos y compras</option>
+                            <option value="comentarios">Comentarios o sugerencias</option>
+                            <option value="otro">Otro motivo</option>
+                        </select>
+                    </div>
+
+                    <div class="contacto__campo">
+                        <label for="mensaje">Mensaje <span aria-hidden="true">*</span></label>
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="6"
+                            required
+                            maxlength="1000"
+                            aria-describedby="ayuda-mensaje"></textarea>
+                        <small id="ayuda-mensaje">Describe tu consulta en un máximo de 1000 caracteres.</small>
+                    </div>
+
+                    <div class="contacto__privacidad">
+                        <input type="checkbox" id="privacidad" name="privacidad" required>
+                        <label for="privacidad">Confirmo que los datos proporcionados son correctos y acepto que se utilicen para responder a mi consulta. <span aria-hidden="true">*</span></label>
+                    </div>
+
+                    <button type="submit" class="global__boton contacto__enviar">Enviar mensaje</button>
+
+                    <p id="estado-formulario" class="contacto__estado" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Derechos reservados &copy; Glossweb</p>
+        <small>Los productos ofrecidos en esta página pueden o no estar disponibles en tienda.</small>
+    </footer>
+
+    <script src="js/contacto.js" defer></script>
+</body>
+</html>

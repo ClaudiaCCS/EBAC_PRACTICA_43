@@ -1,0 +1,209 @@
+/** CSS DEL HEADER **/
+
+header {
+    width: 100%;
+}
+
+.header__contenedor--logo {
+    height: 7rem;
+
+}
+
+.header__contenedor--hero {
+    @include imagen_barra("../img/hero.png", 20rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .header__contenedor--card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+
+        .header__contenedor--version {
+            font-family: 'Monserrat', sans-serif;
+            font-size: 1rem;
+            color: $color_cafe_carrito;
+            margin: 0;
+        }
+
+        img {
+            height: 1.5rem;
+            width: 10rem;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .header__contenedor--inspira {
+            font-family: $font_carrito_titulos;
+            font-size: 2rem;
+            margin: 0;
+            font-weight: 700;
+            color: $color_precios;
+
+            span {
+                color: $color_rosa_fuerte;
+            }
+        }
+
+        .header__contenedor--accesorio {
+            font-family: $font-carrito_productos;
+            font-size: 1rem;
+            margin: 0;
+            color: $color_precios;
+        }
+
+        a {
+            font-size: 1rem;
+            width: 50%;
+        }
+    }
+
+}
+
+
+.header__contenedor--cartylogo {
+    display: flex;
+    gap: 3rem;
+}
+
+/** CSS Header para pantallas de mas de 768px **/
+@media (min-width: 768px) {
+    /**.global__menus {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }**/
+
+    .header__contenedor--encabezado {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .header__contenedor--navegacion {
+        gap: 2rem;
+        padding-right: 2rem;
+
+        a {
+            font-size: 1.5rem;
+            padding: 1rem;
+        }
+    }
+
+    .header__contenedor--hero {
+        height:30rem;
+    }
+
+
+    .header__contenedor--palabra {
+        font-weight: 500;
+
+        span {
+            font-weight: 700;
+        }
+    }
+
+    .header__contenedor--botonb {
+        padding: 1rem 3rem;
+        font-size: 1.8rem;
+    }
+}
+
+.header__contenedor--glasscard {
+    //position:relative;
+
+    margin-left: 40rem;
+    width:420px;
+
+    padding:45px;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.16);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.15),
+        inset 0 1px 0 rgba(255,255,255,.55);
+
+    &::before {
+        content:"";
+
+    //position:absolute;
+
+    inset:0;
+
+    padding:2px;
+
+    border-radius:inherit;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #FFFDF5 0%,
+
+        #FDF1C4 10%,
+
+        #F4D88D 25%,
+
+        #D4AF37 40%,
+
+        #FFD79A 55%,
+
+        #F8C9C9 75%,
+
+        #FFE6EF 100%
+
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite:xor;
+
+    mask-composite:exclude;
+
+    pointer-events:none;
+    }
+
+    &::after {
+        content:"";
+
+    //position:absolute;
+
+    top:0;
+
+    left:-40%;
+
+    width:180%;
+
+    height:90px;
+
+    background:
+
+    linear-gradient(
+
+        to bottom,
+
+        rgba(255,255,255,.35),
+
+        transparent
+
+    );
+
+    transform:rotate(-6deg);
+    }
+
+}
